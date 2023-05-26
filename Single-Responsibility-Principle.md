@@ -11,5 +11,5 @@ Yazılımda sadece bıçak daha iyi tercihtir.
 * Sıkı bağlantı istenmez.
 * Yani bir class üzerinde yapılan degişiklik diğer classlara sıçramaması gerekir.
 
-Kodlarımız elbette degişebilir ancak her classın degişmesi için tek bir nedeni olmalı
+Kodlarımız elbette degişebilir ancak her classın degişmesi için sadece tek bir nedeni olmalı.
 
