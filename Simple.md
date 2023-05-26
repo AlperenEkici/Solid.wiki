@@ -10,3 +10,6 @@ Yazılımda sadece bıçak daha iyi tercihtir.
 * Karşılıklı Baglılık düzeyidir.
 * Sıkı bağlantı istenmez.
 * Yani bir class üzerinde yapılan degişiklik diğer classlara sıçramaması gerekir.
+
+Kodlarımız elbette degişebilir ancak her classın degişmesi için tek bir nedeni olmalı
+
