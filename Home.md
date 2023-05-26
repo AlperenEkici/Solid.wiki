@@ -1,4 +1,5 @@
 ### Solid
-* S->Single Responsibility Principle
-* O->Open Closed Principle
-* L->Liskov Substitution Principle
+* S -> Single Responsibility Principle
+* O -> Open Closed Principle
+* L -> Liskov Substitution Principle
+* I -> Interface Segregation Principle
