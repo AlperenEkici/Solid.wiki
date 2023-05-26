@@ -2,9 +2,9 @@
 
 ### Bad Design
 public interface IMultiFunction {<br/>
-  public void print();<br/>
-  public void scan();<br/>
-  public void fax();<br/>
+  <p/>public void print();<br/>
+ <p/> public void scan();<br/>
+ <p/> public void fax();<br/>
 }<br/>
 
 //print scan ve fax işlemini yapabilen cihaz <br/>
