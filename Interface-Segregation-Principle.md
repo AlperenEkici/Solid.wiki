@@ -1,11 +1,11 @@
 * Hiçbir class kullanmadıgı yöntemlere bağlı olmamalıdır
 
 ### Bad Design
-public interface IMultiFunction {<br>
-  public void print();
-  public void scan();
-  public void fax();
-}
+public interface IMultiFunction {<br/>
+  public void print();<br/>
+  public void scan();<br/>
+  public void fax();<br/>
+}<br/>
 
 //print scan ve fax işlemini yapabilen cihaz
 public class XeroxWorkCentre implements IMultiFunction{
