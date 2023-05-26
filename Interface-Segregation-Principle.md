@@ -7,41 +7,41 @@ public interface IMultiFunction {<br/>
   public void fax();<br/>
 }<br/>
 
-//print scan ve fax işlemini yapabilen cihaz
-public class XeroxWorkCentre implements IMultiFunction{
-  public void print(){
-    //code
-  }
-  public void scan(){
-    //code
-  }
-  public void fax(){
-    //code
-  }
-}
+//print scan ve fax işlemini yapabilen cihaz <br/>
+public class XeroxWorkCentre implements IMultiFunction{ <br/>
+  public void print(){ <br/>
+    //code <br/>
+  } <br/>
+  public void scan(){ <br/>
+    //code <br/>
+  } <br/>
+  public void fax(){ <br/>
+    //code <br/>
+  } <br/>
+} <br/>
 
-//printer ve scan işlemi yapabilen cihaz
-public class HpPrinter implements IMultiFunction{
-  public void print(){
-    //code
-  }
-  public void scan(){
-    //code
-  }
-  public void fax(){
-    //Exeption
-  }
-}
+//printer ve scan işlemi yapabilen cihaz <br/>
+public class HpPrinter implements IMultiFunction{ <br/>
+  public void print(){ <br/>
+    //code <br/>
+  } <br/>
+  public void scan(){ <br/>
+    //code <br/>
+  } <br/>
+  public void fax(){ <br/>
+    //Exeption <br/>
+  } <br/>
+} <br/>
 
-//Sadece print işlemi yapan cihaz
-public class Canon implements IMultiFunction{
-  public void print(){
-    //code
-  }
-  public void scan(){
-    //Exeption
-  }
-  public void fax(){
-    //Exeption
-  }
-}
+//Sadece print işlemi yapan cihaz <br/>
+public class Canon implements IMultiFunction{ <br/>
+  public void print(){ <br/>
+    //code <br/> 
+  } <br/>
+  public void scan(){ <br/>
+    //Exeption <br/>
+  } <br/>
+  public void fax(){ <br/>
+    //Exeption <br/>
+  } <br/>
+} <br/>
