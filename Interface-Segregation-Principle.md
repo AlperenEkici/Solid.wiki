@@ -1,7 +1,7 @@
 * Hiçbir class kullanmadıgı yöntemlere bağlı olmamalıdır
 
 ### Bad Design
-public interface IMultiFunction {
+public interface IMultiFunction {<br>
   public void print();
   public void scan();
   public void fax();
